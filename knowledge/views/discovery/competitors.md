@@ -21,6 +21,7 @@ generated:
 
 - [реализации подхода LLM Wiki](../../domains/llm-wiki-implementations.md);
 - [системы долговременной памяти агентов](../../domains/agent-memory-systems.md);
+- [OpenViking](../../domains/openviking.md);
 - [корпоративные платформы знаний](../../domains/company-knowledge-platforms.md);
 - [Hermes Agent](../../domains/hermes-agent.md).
 
