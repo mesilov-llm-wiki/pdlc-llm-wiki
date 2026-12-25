@@ -71,7 +71,8 @@ generated:
 
 ### OpenViking
 
-База контекста для агентов от команды Volcano Engine.[^openviking]
+База контекста для агентов от команды Volcano Engine.[^openviking] Устройство продукта
+и плагина для DSH описано на странице [OpenViking](openviking.md).
 
 - Знания, память и навыки лежат в виртуальной файловой системе `viking://`.
   Память извлекается из сессий в файлы Markdown.[^openviking]

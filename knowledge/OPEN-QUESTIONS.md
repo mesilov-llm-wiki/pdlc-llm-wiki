@@ -35,7 +35,7 @@ generated:
 - Ход проверки: принят [первый прогон бенчмарка](decisions/2026-12-benchmark-first-run.md).
   Он сравнивает ответы по готовому корпусу, а не память группы, и ещё не запущен.
 - Связанные страницы: [конкурентное окружение](views/discovery/competitors.md),
-  [системы памяти](domains/agent-memory-systems.md).
+  [системы памяти](domains/agent-memory-systems.md), [OpenViking](domains/openviking.md).
 
 ## Как llm-wiki разграничивает доступ людей и агентов
 
@@ -57,7 +57,8 @@ generated:
 - Кто проверяет: не назначено.
 - Достаточный ответ: выбранная форма и причины выбора, записанные решением.
 - Связанные страницы: [Hermes Agent](domains/hermes-agent.md),
-  [предположения](ASSUMPTIONS.md).
+  [предположения](ASSUMPTIONS.md),
+  [сравнение плагина и MCP](domains/openviking.md#сравнение-с-подключением-только-по-mcp).
 
 ## Нужны ли llm-wiki закрытый контур и запись в реестре российского ПО
 
