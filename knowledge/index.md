@@ -8,7 +8,7 @@
 
 ## Решения
 
-* [Первый прогон бенчмарка](decisions/2026-12-benchmark-first-run.md) — принятый выбор сравнения llm-wiki и OpenViking на вики Hexlet; часть параметров не решена.
+* [Первый прогон бенчмарка](decisions/2026-12-benchmark-first-run.md) — принятый выбор сравнения llm-wiki и OpenViking на вики Hexlet; работа описана задачей в репозитории `llm-wiki-benchmark`, часть параметров не решена.
 
 ## Конкуренты и окружение
 
