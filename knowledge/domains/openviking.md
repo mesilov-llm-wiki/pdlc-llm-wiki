@@ -13,9 +13,11 @@ sources:
     resource: /raw/sources/2026-12-25-openviking-plugin-shared-lib/README.md
   - id: research
     resource: /raw/research/2026-12-25-openviking-dsh-plugin/README.md
+  - id: capture-switch
+    resource: /raw/sources/2026-12-25-openviking-dsh-capture-switch/README.md
 generated:
   by: agent:wiki-update
-  at: 2026-12-25T07:37:22Z
+  at: 2026-12-25T07:58:35Z
 ---
 # OpenViking
 
@@ -254,6 +256,12 @@ DSH скрывает учётные данные от дочерних проц�
 Параметр `mcpEnabled: false` отключает и инструменты, и навыки. Поиск и запись
 продолжают работать.[^dsh-plugin]
 
+Параметр `syncTurns: false` отключает автоматическую запись и фиксацию. Профиль
+и поиск продолжают работать. То же делает переменная окружения
+`OPENVIKING_AUTO_CAPTURE` со значением `false`. Инструмент `remember` этот параметр,
+судя по коду, не закрывает. Его закрывает режим `read-only`, но параметра настройки
+для режима нет.[^capture-switch]
+
 ## Ограничения
 
 - **Версии DSH.** Нужна версия от `0.1.7-rc.2` и ниже `1.0.0`. На старых версиях
@@ -278,4 +286,5 @@ DSH скрывает учётные данные от дочерних проц�
 [^openviking-readme]: README репозитория `volcengine/OpenViking` на commit `bd001fc` от 2026-12-25.
 [^dsh-plugin]: Код, README и руководство плагина OpenViking для DSH на commit `bd001fc` от 2026-12-25.
 [^shared-lib]: Общая библиотека плагинов OpenViking `examples/agent-hook-plugin/lib` на commit `bd001fc` от 2026-12-25.
+[^capture-switch]: README и код плагина OpenViking для DSH об отключении записи, commit `bd001fc` от 2026-12-25.
 [^research]: Исследование архитектуры плагина OpenViking для DSH от 2026-12-25.
