@@ -13,9 +13,11 @@ sources:
     resource: /raw/sources/2026-12-25-openviking-dsh-guide/README.md
   - id: openviking-readme-setup
     resource: /raw/sources/2026-12-25-openviking-readme-setup/README.md
+  - id: capture-switch
+    resource: /raw/sources/2026-12-25-openviking-dsh-capture-switch/README.md
 generated:
-  by: agent:wiki-decide
-  at: 2026-12-25T05:57:15Z
+  by: agent:wiki-update
+  at: 2026-12-25T07:58:35Z
 ---
 # Открытые вопросы
 
@@ -83,14 +85,19 @@ generated:
 
 ## Как исключить влияние записи ходов плагином OpenViking
 
-- Что неизвестно: можно ли отключить запись ходов в сессию OpenViking.
-  Плагин для DeepSeek Harness записывает каждый ход; настройку отключения
-  агент на странице плагина не нашёл.[^openviking-dsh-guide]
+- Что известно: по умолчанию плагин для DeepSeek Harness записывает каждый
+  ход.[^openviking-dsh-guide] Параметр `syncTurns: false` отключает эту запись,
+  а поиск оставляет. Так говорят README и код; запуском это
+  не проверено.[^capture-switch]
+- Что неизвестно: работает ли параметр в прогоне и как закрыть модели инструмент
+  `remember`. Параметр его, судя по коду, не закрывает. Не проверено и то, меняет ли
+  сервер данные при самом поиске.[^capture-switch]
 - На что влияет: независимость повторов в бенчмарке.
 - Кто проверяет: не назначено.
-- Достаточный ответ: настройка из справочника OpenViking или порядок запуска
-  с чистым хранилищем.
-- Связанные страницы: [первый прогон бенчмарка](decisions/2026-12-benchmark-first-run.md).
+- Достаточный ответ: пробный запуск, после которого в хранилище есть только
+  корпус, или порядок запуска с чистым хранилищем.
+- Связанные страницы: [первый прогон бенчмарка](decisions/2026-12-benchmark-first-run.md),
+  [настройки плагина OpenViking](domains/openviking.md#настройки).
 
 ## Какую модель эмбеддингов использует сервер OpenViking в бенчмарке
 
@@ -105,4 +112,5 @@ generated:
 [^research-russia]: Исследование конкурентов на российском рынке от 2026-12-24.
 [^benchmark-design]: Письменные сообщения пользователя mesilov агенту от 2026-12-25.
 [^openviking-dsh-guide]: Документация OpenViking «DeepSeek Harness», получена 2026-12-25.
+[^capture-switch]: README и код плагина OpenViking для DSH об отключении записи, commit `bd001fc` от 2026-12-25.
 [^openviking-readme-setup]: README репозитория `volcengine/OpenViking` на 2026-12-24, выдержка о развёртывании.
