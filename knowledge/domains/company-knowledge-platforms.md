@@ -93,7 +93,9 @@ Y Combinator 2026-12-24 показывает раздел «Winter 2027», и т
 
 ## Что не рассмотрено
 
-Продукты Notion, Atlassian, Microsoft, Guru и Dust не рассматривались. Из
+Продукты Microsoft и Dust не рассматривались. Notion, Confluence, Guru
+и ServiceNow рассмотрены только по одной теме —
+[владение знаниями](knowledge-ownership.md). Из
 российских не рассмотрены «Битрикс24», Naumen, ELMA и Jay Knowledge Hub от Just AI.
 
 [^onyx]: README и сведения репозитория `onyx-dot-app/onyx` на 2026-12-24.
