@@ -15,11 +15,15 @@ sources:
     resource: /raw/sources/2026-12-25-openviking-readme-setup/README.md
   - id: capture-switch
     resource: /raw/sources/2026-12-25-openviking-dsh-capture-switch/README.md
+  - id: mcp
+    resource: /raw/sources/2026-12-26-mcp-server-docs/README.md
+  - id: companions
+    resource: /raw/sources/2026-12-26-llm-wiki-companions/README.md
   - id: owners-research
     resource: /raw/research/2026-12-26-knowledge-owners/README.md
 generated:
-  by: agent:wiki-research
-  at: 2026-12-26T06:29:20Z
+  by: agent:wiki-update
+  at: 2026-12-26T06:34:34Z
 ---
 # Открытые вопросы
 
@@ -44,18 +48,22 @@ generated:
 
 ## Как llm-wiki разграничивает доступ людей и агентов
 
-- Что неизвестно: какие средства доступа есть у llm-wiki и какие нужны
-  организации. Продукты для команд из обзора описывают разграничение доступа.
+- Что известно: у MCP-сервера своего входа нет, допущенный клиент видит всю вики.
+  Доступ к вики целиком делят ключи LiteLLM.[^mcp]
+- Что неизвестно: хватает ли этого организации. Продукты для команд из обзора описывают разграничение доступа.
 - На что влияет: типовые сценарии развёртывания в организации.
 - Кто проверяет: не назначено.
-- Достаточный ответ: описание текущих средств доступа llm-wiki и требований
-  хотя бы одной организации.
-- Связанные страницы: [продуктовые цели](domains/product-goals.md),
+- Достаточный ответ: требования хотя бы одной организации, сопоставленные с текущими
+  средствами доступа.
+- Связанные страницы: [развёртывание для команды](domains/features/team-deployment.md),
+  [продуктовые цели](domains/product-goals.md),
   [конкурентное окружение](views/discovery/competitors.md).
 
 ## В какой форме llm-wiki работает через Hermes Agent
 
-- Что неизвестно: будет ли это навык, провайдер памяти или подключение по MCP.
+- Что известно: выпущен альфа-плагин 0.1.0-alpha.2 — провайдер памяти, который
+  только читает.[^companions]
+- Что неизвестно: останется ли эта форма основной или нужны навык и подключение по MCP.
   В агенте уже есть свой навык `llm-wiki`, а активным может быть один внешний
   провайдер памяти.
 - На что влияет: цель о типовых сценариях работы через Гермес.
@@ -131,4 +139,6 @@ generated:
 [^openviking-dsh-guide]: Документация OpenViking «DeepSeek Harness», получена 2026-12-25.
 [^capture-switch]: README и код плагина OpenViking для DSH об отключении записи, commit `bd001fc` от 2026-12-25.
 [^openviking-readme-setup]: README репозитория `volcengine/OpenViking` на 2026-12-24, выдержка о развёртывании.
+[^mcp]: Документация MCP-сервера, commit `e35f8f3`, получена 2026-12-26.
+[^companions]: README плагина llm-wiki для Hermes Agent, commit `095c820`, получен 2026-12-26.
 [^owners-research]: Исследование владельцев знаний от 2026-12-26.

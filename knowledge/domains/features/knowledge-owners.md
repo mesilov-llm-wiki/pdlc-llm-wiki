@@ -1,7 +1,7 @@
 ---
 type: Page
 title: Владельцы знаний
-description: Спроектированная функция llm-wiki — владелец базы, раздела и статьи, проверка правок после публикации; паритет с другими системами и пробелы на 2026-12-26, функция не реализована.
+description: Функция llm-wiki — владелец базы, раздела и статьи, проверка правок после публикации; паритет с другими системами и пробелы на 2026-12-26, код в открытом PR, не выпущено.
 sources:
   - id: issues
     resource: /raw/sources/2026-12-26-knowledge-owners-issues/README.md
@@ -21,16 +21,20 @@ sources:
     resource: /raw/sources/2026-12-26-github-codeowners/README.md
   - id: scope
     resource: /raw/sources/2026-12-26-knowledge-owners-scope/README.md
+  - id: skill
+    resource: /raw/sources/2026-12-26-llm-wiki-skill-0-4-3/README.md
   - id: research
     resource: /raw/research/2026-12-26-knowledge-owners/README.md
 generated:
-  by: agent:wiki-research
-  at: 2026-12-26T06:29:20Z
+  by: agent:wiki-update
+  at: 2026-12-26T06:34:34Z
 ---
 # Владельцы знаний
 
 Функция показывает, кто отвечает за каждую статью вики и какие статьи ждут его
-проверки. На 2026-12-26 она спроектирована, но не реализована.[^issues]
+проверки. На 2026-12-26 она не выпущена: код лежит
+в открытом [PR 96](https://github.com/mesilov-llm-wiki/llm-wiki-skill/pull/96), в `main` его нет.[^skill]
+Страница описывает задачи, с кодом PR агент её не сверял.
 
 **Вывод о паритете.** Полного паритета нет. Основа совпадает: ответственный,
 подтверждение человеком, очередь на проверку, статьи без владельца. Срок
@@ -142,4 +146,5 @@ MCP-сервера. Сервис записи сверяет email сотруд�
 [^servicenow]: Документация ServiceNow «Ownership groups», выпуск Zurich, от 2025-07-31.
 [^codeowners]: Документация GitHub о файле CODEOWNERS, получена 2026-12-26.
 [^scope]: Сообщение пользователя mesilov от 2026-12-26 и снимки задач 94 и 95 набора llm-wiki.
+[^skill]: Наблюдение агента по GitHub от 2026-12-26: PR 96 набора llm-wiki открыт.
 [^research]: Исследование владельцев знаний от 2026-12-26: вопрос, методика и ограничения.
